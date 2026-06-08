@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación de Caso - Derecho Comercial</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">⚖️</div>
+            <h1>Bufete de Derecho Comercial</h1>
+            <p class="subtitle">Evaluación de necesidad de asesoría empresarial</p>
+        </header>
+
+        <form id="evaluationForm">
+            <!-- Sección de contacto -->
+            <section class="section contact-section">
+                <h2>Datos de Contacto</h2>
+                <div class="form-group">
+                    <label for="nombre">Nombre completo *</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ingrese su nombre">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="celular">Celular *</label>
+                        <input type="tel" id="celular" name="celular" required placeholder="Ej: 555-123-4567">
+                    </div>
+                    <div class="form-group">
+                        <label for="correo">Correo electrónico *</label>
+                        <input type="email" id="correo" name="correo" required placeholder="correo@ejemplo.com">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de preguntas -->
+            <section class="section questions-section">
+                <h2>Evaluación de su Caso Empresarial</h2>
+                <p class="instructions">Responda las siguientes preguntas para determinar si su caso requiere asesoría especializada.</p>
+
+                <div class="question-card">
+                    <p class="question-number">Pregunta 1</p>
+                    <p class="question-text">¿Ha constituido legalmente su empresa (SAS, SA, SRL)?</p>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q1" value="1" required>
+                            <span class="radio-custom"></span>
+                            Sí, está constituida
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q1" value="0">
+                            <span class="radio-custom"></span>
+                            No, aún no
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <p class="question-number">Pregunta 2</p>
+                    <p class="question-text">¿Cuenta con contrato social actualizado?</p>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q2" value="1" required>
+                            <span class="radio-custom"></span>
+                            Sí, está actualizado
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q2" value="0">
+                            <span class="radio-custom"></span>
+                            No / No tengo / No sé
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <p class="question-number">Pregunta 3</p>
+                    <p class="question-text">¿Tiene contratos con proveedores por escrito?</p>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q3" value="1" required>
+                            <span class="radio-custom"></span>
+                            Sí, todos están por escrito
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q3" value="0">
+                            <span class="radio-custom"></span>
+                            No, son verbales o no tengo
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <p class="question-number">Pregunta 4</p>
+                    <p class="question-text">¿Ha registrado marcas o signos distintivos?</p>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q4" value="1" required>
+                            <span class="radio-custom"></span>
+                            Sí, están registrados
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q4" value="0">
+                            <span class="radio-custom"></span>
+                            No
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <p class="question-number">Pregunta 5</p>
+                    <p class="question-text">¿Tiene acuerdos de confidencialidad con empleados/socios?</p>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q5" value="1" required>
+                            <span class="radio-custom"></span>
+                            Sí, con todos
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q5" value="0">
+                            <span class="radio-custom"></span>
+                            No / Solo con algunos
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <p class="question-number">Pregunta 6</p>
+                    <p class="question-text">¿Ha tenido conflictos societarios en los últimos 12 meses?</p>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q6" value="0" required>
+                            <span class="radio-custom"></span>
+                            No, ninguno
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q6" value="1">
+                            <span class="radio-custom"></span>
+                            Sí, he tenido
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <p class="question-number">Pregunta 7</p>
+                    <p class="question-text">¿Cumple con obligaciones tributarias y laborales al día?</p>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q7" value="1" required>
+                            <span class="radio-custom"></span>
+                            Sí, todo está al día
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q7" value="0">
+                            <span class="radio-custom"></span>
+                            No / No estoy seguro
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <p class="question-number">Pregunta 8</p>
+                    <p class="question-text">¿Tiene políticas de protección de datos personales?</p>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q8" value="1" required>
+                            <span class="radio-custom"></span>
+                            Sí, implementadas
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q8" value="0">
+                            <span class="radio-custom"></span>
+                            No
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <p class="question-number">Pregunta 9</p>
+                    <p class="question-text">¿Ha realizado operaciones comerciales internacionales?</p>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q9" value="0" required>
+                            <span class="radio-custom"></span>
+                            No, solo nacionales
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q9" value="1">
+                            <span class="radio-custom"></span>
+                            Sí
+                        </label>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <p class="question-number">Pregunta 10</p>
+                    <p class="question-text">¿Cuenta con pólizas o seguros empresariales?</p>
+                    <div class="options">
+                        <label class="option">
+                            <input type="radio" name="q10" value="1" required>
+                            <span class="radio-custom"></span>
+                            Sí, tengo cobertura
+                        </label>
+                        <label class="option">
+                            <input type="radio" name="q10" value="0">
+                            <span class="radio-custom"></span>
+                            No
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <button type="submit" class="submit-btn">Evaluar mi Caso</button>
+        </form>
+
+        <!-- Modal de resultado -->
+        <div id="resultModal" class="modal hidden">
+            <div class="modal-content">
+                <div id="resultIcon" class="result-icon"></div>
+                <h2 id="resultTitle"></h2>
+                <p id="resultMessage"></p>
+                <p id="resultScore"></p>
+                <button id="closeModal" class="close-btn">Cerrar</button>
+            </div>
+        </div>
+
+        <!-- Loading overlay -->
+        <div id="loadingOverlay" class="loading-overlay hidden">
+            <div class="spinner"></div>
+            <p>Procesando su evaluación...</p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Bufete de Derecho Comercial - Demo de Automatización</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
